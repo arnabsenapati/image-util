@@ -521,6 +521,22 @@ body {
   transform: translateY(1px);
 }
 
+.btn-quick {
+  background-color: var(--accent);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.2);
+}
+
+.btn-quick:hover {
+  background-color: var(--accent-hover);
+  box-shadow: 0 6px 16px rgba(99, 102, 241, 0.3);
+}
+
+.btn-quick:active {
+  transform: translateY(1px);
+}
+
 .btn-secondary {
   background-color: rgba(148, 163, 184, 0.06);
   border: 1px solid rgba(255, 255, 255, 0.05);
